@@ -1,12 +1,12 @@
 :root {
-  --cor-primaria: #3E9B83;
-  --cor-primaria-escura: #2A7A66;
+  --cor-primaria: ##008CFF;
+  --cor-primaria-escura: #647D91;
   --cor-destaque: #E0A94F;
-  --cor-fundo: #12181F;
+  --cor-fundo: #052341;
   --cor-fundo-suave: #1B242E;
   --cor-texto: #D5DBE0;
   --cor-texto-suave: #8D99A6;
-  --cor-borda: #2E3B48;
+  --cor-borda: white;
 }
 * {
   margin: 0;
@@ -37,14 +37,14 @@ body {
   gap: 12px;
 }
 .logo {
-  color: #ffffff;
+  color: #00F0FF;
   text-decoration: none;
   font-size: 1.35rem;
   font-weight: bold;
 }
 
 .logo span {
-  color: #D5DBE0;
+  color: #69cfd6;
 }
 .menu {
   list-style: none;
@@ -67,14 +67,36 @@ body {
   background-color: var(--cor-primaria);
   color: #ffffff;
 }
+
 .hero {
-  background: linear-gradient(135deg, var(--cor-primaria-escura), var(--cor-primaria));
-  color: #ffffff;
-  padding: 60px 0;
+  background-color: var(--cor-primaria);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 50px;
+  
 }
+.img-hero {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+  flex-direction: row-reverse;
+}
+
+.img-hero img {
+  width: 100%;       
+  max-width: 600px;  
+  height: auto;
+  object-fit: cover;
+  
+}
+
 .etiqueta {
   display: inline-block;
-  background-color: rgba(255, 255, 255, 0.18);
+  background-color: var (--cor-primaria-escura);
   color: #ffffff;
   padding: 4px 12px;
   border-radius: 999px;
@@ -83,7 +105,7 @@ body {
   margin-bottom: 14px;
 }
 .card .etiqueta {
-  background-color: #dbeafe;
+  background-color: #008CFF;
   color: var(--cor-primaria-escura);
 }
 .hero h1 {
@@ -118,7 +140,7 @@ body {
 }
 .secao .btn-primario,
 .card .btn-primario {
-  background-color: var(--cor-primaria);
+  background-color: var(--cor-primaria-es);
   color: #ffffff;
 }
 .btn-secundario {
@@ -155,7 +177,7 @@ body {
 .secao h2 {
   font-size: 1.5rem;
   margin-bottom: 8px;
-  color: var(--cor-primaria-escura);
+  color: white;
 }
 .secao-destaque h2 {
   color: #ffffff;
@@ -176,14 +198,14 @@ body {
   gap: 24px;
 }
 .card {
-  background-color: #232A40;
+  background-color: #647D91;
   border: 1px solid var(--cor-borda);
   border-radius: 10px;
   padding: 22px;
 }
 .card h2,
 .card h3 {
-  color: var(--cor-primaria-escura);
+  color:  #052341;
   margin-bottom: 10px;
 }
 .card p + p {
@@ -226,7 +248,7 @@ body {
   font-size: 0.95rem;
 }
 .rodape {
-  background-color: #0f172a;
+  background-color: #052341;
   color: #cbd5e1;
   text-align: center;
   padding: 24px 0;
