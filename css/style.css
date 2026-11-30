@@ -107,7 +107,19 @@ body {
 .card .etiqueta {
   background-color: #008CFF;
   color: var(--cor-primaria-escura);
+
 }
+.perguntas {
+  padding: 10px 100px 40px;
+
+}.perguntas h2 {
+  color: red;
+  padding: 10px 10px;
+
+}.perguntas h3 {
+  color: white;
+}
+
 .hero h1 {
   font-size: 2.1rem;
   margin-bottom: 14px;
