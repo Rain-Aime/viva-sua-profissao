@@ -1,5 +1,5 @@
 :root {
-  --cor-primaria: ##008CFF;
+  --cor-primaria: #008CFF;
   --cor-primaria-escura: #647D91;
   --cor-destaque: #E0A94F;
   --cor-fundo: #052341;
@@ -149,7 +149,7 @@ body {
 
 .etiqueta {
   display: inline-block;
-  background-color: var (--cor-primaria-escura);
+  background-color: var(--cor-primaria-escura);
   color: #ffffff;
   padding: 4px 12px;
   border-radius: 999px;
@@ -275,7 +275,7 @@ body {
 }
 .secao .btn-primario,
 .card .btn-primario {
-  background-color: var(--cor-primaria-es);
+  background-color: var(--cor-primaria);
   color: #ffffff;
 }
 .btn-secundario {
@@ -393,4 +393,134 @@ body {
   margin-top: 6px;
   font-size: 0.85rem;
   color: #94a3b8;
+}
+
+
+/* ==========================================================
+   RESPONSIVIDADE (adicionado)
+   Fica no final do arquivo para sobrescrever as regras acima.
+   Lembre de ter no <head> do HTML:
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   ========================================================== */
+
+/* Evita rolagem horizontal e o zoom automático de fonte no celular */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  overflow-x: hidden;
+}
+
+/* Imagens e vídeos nunca passam do tamanho da tela
+   (exceto a imagem decorativa do FAQ, que é grande de propósito) */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+.img-perguntas img {
+  max-width: none;
+  height: 700px;
+}
+
+/* Grids que não estouram em telas muito pequenas (ex.: 320px) */
+.grid-cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+}
+.grid-duas-colunas {
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+}
+
+/* Título do hero cresce e diminui suavemente (máximo = 2.1rem, como antes) */
+.hero h1 {
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+}
+
+/* Notebooks pequenos e tablets na horizontal */
+@media (max-width: 1100px) {
+  .topo .container {
+    padding: 10px 40px;
+  }
+
+  .container-cards {
+    padding: 10px 40px;
+  }
+}
+
+/* Tablets na vertical e celulares grandes */
+@media (max-width: 768px) {
+  .topo .container {
+    padding: 10px 20px;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .menu {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .container-cards {
+    padding: 10px 16px;
+  }
+
+  .hero {
+    padding: 32px 16px;
+  }
+
+  .botoes-hero {
+    justify-content: center;
+  }
+
+  .secao {
+    padding: 32px 0;
+  }
+
+  .cabecalho-pagina {
+    padding: 28px 0;
+  }
+
+  .conteudo-perguntas h2 {
+    font-size: 1.6rem;
+  }
+
+  /* A imagem do FAQ deixa de ser fixa e se ajusta à tela */
+  .img-perguntas {
+    width: 100%;
+  }
+
+  .img-perguntas img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  .hero {
+    padding: 24px 12px;
+  }
+
+  .botoes-hero {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .cabecalho-pagina h1 {
+    font-size: 1.5rem;
+  }
+
+  .perguntas {
+    padding: 40px 16px;
+  }
 }
