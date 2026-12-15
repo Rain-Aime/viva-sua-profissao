@@ -298,6 +298,21 @@ body {
   color: #e2e8f0;
   border: none;
 }
+
+.botoes-hero .btn {
+  background-color: #ffffff;
+  color: #052341;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.35);
+}
+
+.botoes-hero .btn:hover,
+.botoes-hero .btn:focus,
+.botoes-hero .btn:active {
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.5);
+}
+
 .cabecalho-pagina {
   background-color: var(--cor-fundo-suave);
   padding: 40px 0;
