@@ -245,6 +245,7 @@ body {
   font-size: 2.1rem;
   margin-bottom: 14px;
   max-width: 720px;
+  text-shadow: 0 0 12px rgba(0, 195, 255, 0.7);
 }
 .hero p {
   font-size: 1.08rem;
@@ -259,27 +260,32 @@ body {
 }
 .btn {
   display: inline-block;
-  padding: 11px 20px;
-  border-radius: 8px;
+  color: #e2e8f0;
   text-decoration: none;
-  font-weight: bold;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  padding: 8px 14px;
+  border-radius: 6px;
   border: none;
   cursor: pointer;
+  background-color: rgba(5, 35, 65, 0.25);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
-.btn-primario {
-  background-color: #ffffff;
-  color: var(--cor-primaria-escura);
-}
-.secao .btn-primario,
-.card .btn-primario {
+
+.btn:hover,
+.btn:focus,
+.btn:active {
   background-color: var(--cor-primaria);
   color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.5);
 }
+
+.btn-primario,
 .btn-secundario {
-  background-color: transparent;
-  color: #ffffff;
-  border: 2px solid #ffffff;
+  background-color: rgba(5, 35, 65, 0.25);
+  color: #e2e8f0;
+  border: none;
 }
 .cabecalho-pagina {
   background-color: var(--cor-fundo-suave);
