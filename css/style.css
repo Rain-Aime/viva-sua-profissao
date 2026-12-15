@@ -352,17 +352,20 @@ body {
   margin-bottom: 8px;
 }
 .caixa-banner {
-  border: 2px dashed var(--cor-primaria);
+  border: none;            /* remove a linha pontilhada */
   background-color: var(--cor-fundo-suave);
   border-radius: 10px;
-  padding: 48px 20px;
+  padding: 0;
+  overflow: hidden;
   text-align: center;
   color: var(--cor-texto-suave);
 }
+
 .caixa-banner img {
-  max-width: 100%;
+  display: block;         
+  width: 100%;
   height: auto;
-  border-radius: 8px;
+  border-radius: 0;      
 }
 .form-simulado {
   display: flex;
