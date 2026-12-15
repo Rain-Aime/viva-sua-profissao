@@ -1,4 +1,4 @@
-:root {
+  :root {
   --cor-primaria: #008CFF;
   --cor-primaria-escura: #647D91;
   --cor-destaque: #E0A94F;
@@ -41,14 +41,14 @@ body {
 
 }
 .logo {
-  color: #00F0FF;
+  color: #052341;          
   text-decoration: none;
-  font-size: 1.35rem;
+  font-size: 2rem;         
   font-weight: bold;
 }
 
 .logo span {
-  color: #69cfd6;
+  color: #052341;          
 }
 .menu {
   list-style: none;
@@ -59,18 +59,24 @@ body {
 .menu a {
   color: #e2e8f0;
   text-decoration: none;
-   justify-content: space-between;
-  font-size: 0.95rem;
-  padding: 6px 10px;
+  font-size: 1.00rem;
+  padding: 8px 14px;
   border-radius: 6px;
-  transition: background-color 0.2s;
+  background-color: rgba(5, 35, 65, 0.25);        /* fundo leve para a sombra aparecer melhor */
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);       /* sombra suave embaixo */
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
-.menu a:hover{
+
+.menu a:hover {
   background-color: #2E3B48;
+  transform: translateY(-2px);                    /* o botão "sobe" um pouco */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);      /* sombra mais forte no hover */
 }
+
 .menu a.ativo {
   background-color: var(--cor-primaria);
   color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.5);  /* brilho azul no item ativo */
 }
 .hero {
   display: grid;
@@ -151,11 +157,12 @@ body {
   display: inline-block;
   background-color: var(--cor-primaria-escura);
   color: #ffffff;
-  padding: 4px 12px;
+  padding: 8px 18px;                              /* antes: 4px 12px, acompanha a fonte maior */
   border-radius: 999px;
-  font-size: 0.82rem;
+  font-size: clamp(0.95rem, 2vw, 1.15rem);                             /* antes: 0.82rem, mesmo tamanho do menu */
   font-weight: bold;
   margin-bottom: 14px;
+  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.35);       /* mesma sombra suave do menu */
 }
 .card .etiqueta {
   background-color: #008CFF;
@@ -352,7 +359,7 @@ body {
   margin-bottom: 8px;
 }
 .caixa-banner {
-  border: none;           
+  border: none;            
   background-color: var(--cor-fundo-suave);
   border-radius: 10px;
   padding: 0;
