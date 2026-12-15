@@ -352,7 +352,7 @@ body {
   margin-bottom: 8px;
 }
 .caixa-banner {
-  border: none;            /* remove a linha pontilhada */
+  border: none;           
   background-color: var(--cor-fundo-suave);
   border-radius: 10px;
   padding: 0;
