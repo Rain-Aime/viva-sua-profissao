@@ -1,4 +1,4 @@
-  :root {
+:root {
   --cor-primaria: #008CFF;
   --cor-primaria-escura: #647D91;
   --cor-destaque: #E0A94F;
@@ -25,9 +25,10 @@ body {
   margin: 0 auto;
 }
 .topo {
-  background-color: var(--cor-primaria-escura);
+  background-color: transparent;   /* antes: var(--cor-primaria-escura) */
   color: #ffffff;
   padding: 16px 0;
+  box-shadow: none;                /* remova se tiver adicionado sombra no cabeçalho */
 }
 .topo .container {
   width: 100%;
@@ -154,15 +155,7 @@ body {
 }
 
 .etiqueta {
-  display: inline-block;
-  background-color: var(--cor-primaria-escura);
-  color: #ffffff;
-  padding: 8px 18px;                              /* antes: 4px 12px, acompanha a fonte maior */
-  border-radius: 999px;
-  font-size: clamp(0.95rem, 2vw, 1.15rem);                             /* antes: 0.82rem, mesmo tamanho do menu */
-  font-weight: bold;
-  margin-bottom: 14px;
-  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.35);       /* mesma sombra suave do menu */
+  display: none;
 }
 .card .etiqueta {
   background-color: #008CFF;
