@@ -287,8 +287,8 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  margin-top: 8px;
-  justify-content: center;
+  margin-top: 32px;
+  justify-content: flex-start;
 }
 
 .botoes-hero .btn {
