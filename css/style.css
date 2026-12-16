@@ -806,3 +806,35 @@ video {
     margin-top: 0;
   }
 }
+@media (max-width: 768px) {
+  .logo {
+    text-align: center;
+  }
+
+  .hero {
+    padding-top: 8px;
+    gap: 16px;
+  }
+
+  .img-hero {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+    white-space: normal;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero h1 br {
+    display: none;
+  }
+
+  .lista-hero,
+  .hero ul {
+    text-align: left;
+    padding-left: 18px;
+  }
+}
