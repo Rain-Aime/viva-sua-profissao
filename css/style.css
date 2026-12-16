@@ -839,9 +839,9 @@ video {
   }
 }
 .hero {
-  padding-bottom: 0px;
+  padding-bottom: 10px;
 }
 
 .hero + .secao {
-  padding-top: 10px;
+  padding-top: 5px;
 }
