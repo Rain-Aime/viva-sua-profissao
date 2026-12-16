@@ -198,29 +198,47 @@ body {
 }
 .perguntas {
   display: flex;
-  align-items: flex-start; 
-  gap: 40px;               
-  max-width: 1100px;      
-  margin: 0 auto;          
-  padding: 60px 20px;      
+  align-items: center;
+  gap: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 20px;
   font-family: sans-serif;
 }
 
 
 .img-perguntas {
-  flex: 1;               
-  max-width: 200px;
+  flex: 0 0 640px;
+  max-width: 640px;
+  margin-right: -220px;
+  position: sticky;
+  top: 24px;
+  z-index: 0;
 }
 
 .img-perguntas img {
-  width: 800px;             
-  height: 700px;
-  border-radius: 12px;    
+  width: 100%;
+  height: auto;
   display: block;
   mix-blend-mode: screen;
-  opacity: 0.3;
-  padding: 10px;
+  opacity: 0.7;
+  -webkit-mask-image: linear-gradient(to right, black 50%, transparent 100%);
+  mask-image: linear-gradient(to right, black 50%, transparent 100%);
+}
 
+.conteudo-perguntas {
+  flex: 2;
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .img-perguntas {
+    flex: none;
+    max-width: 280px;
+    margin-right: 0;
+    position: static;
+  }
 }
 
 .conteudo-perguntas {
@@ -306,7 +324,8 @@ body {
   justify-content: flex-start;
 }
 
-.botoes-hero .btn {
+.botoes-hero .btn,
+.secao-destaque .btn {
   font-family: 'Inter', Arial, sans-serif;
   font-weight: 600;
   font-size: 0.95rem;
@@ -316,13 +335,16 @@ body {
   transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s, border-color 0.2s;
 }
 
-.botoes-hero .btn-primario {
+
+.botoes-hero .btn-primario,
+.secao-destaque .btn-primario {
   background: linear-gradient(90deg, #008CFF, #33A9FF);
   color: #ffffff;
   box-shadow: 0 6px 18px rgba(0, 140, 255, 0.35);
 }
 
-.botoes-hero .btn-primario:hover {
+.botoes-hero .btn-primario:hover,
+.secao-destaque .btn-primario:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(0, 140, 255, 0.5);
 }
@@ -844,4 +866,36 @@ video {
 
 .hero + .secao {
   padding-top: 5px;
+}
+.perguntas {
+  padding: 32px 20px;
+  align-items: center;
+}
+
+.conteudo-perguntas h2 {
+  margin-bottom: 14px;
+}
+
+.faq-item {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+}
+
+.faq-item h3 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.faq-item p,
+.faq-item li {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.faq-item ul {
+  margin-top: 4px;
+}
+
+.faq-item li {
+  margin-bottom: 4px;
 }
