@@ -378,7 +378,7 @@ body {
   background-color: var(--cor-primaria);
   color: #ffffff;
   transform: translateY(-2px);
-  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.5);
+  box-shadow: 0 4px 10px rgba(2, 22, 37, 0.5);
 }
 
 .btn-primario,
@@ -389,14 +389,20 @@ body {
 }
 
 .cabecalho-pagina {
-  background-color: var(--cor-fundo-suave);
-  padding: 40px 0;
-  border-bottom: 1px solid var(--cor-borda);
+  background-color: transparent;
+  color: #ffffff;
+  text-align: center;
+  padding: 48px 0;
+  border-bottom: none;
 }
+
 .cabecalho-pagina h1 {
-  font-size: 1.8rem;
-  color: var(--cor-primaria-escura);
-  margin-bottom: 6px;
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+.cabecalho-pagina p {
+  color: #cbd5e1;
 }
 .secao {
   padding: 48px 0;
