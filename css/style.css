@@ -838,3 +838,10 @@ video {
     padding-left: 18px;
   }
 }
+.hero {
+  padding-bottom: 0px;
+}
+
+.hero + .secao {
+  padding-top: 0px;
+}
