@@ -3,29 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre o Projeto Viva Sua Profissão</title>
+  <title>Sobre o Projeto | Viva Sua Profissão</title>
   <meta name="description" content="Arquitetura do site, estrutura de navegação e justificativa técnica do projeto.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
   <header class="topo">
-  <div class="container">
-    <div class="marca">
-      <a href="../index.html" class="logo">Segurança da <span>Informação</span></a>
+    <div class="container">
+      <div class="marca">
+        <a href="../index.html" class="logo">Segurança da <span>Informação</span></a>
+      </div>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="habilidades.html">Habilidades &amp; Mercado</a></li>
+          <li><a href="materiais.html">Materiais &amp; E-book</a></li>
+          <li><a href="sobre.html" class="ativo">Sobre o Projeto</a></li>
+        </ul>
+      </nav>
     </div>
-    <nav aria-label="Menu principal">
-      <ul class="menu">
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="habilidades.html" class="ativo">Habilidades &amp; Mercado</a></li>
-        <li><a href="materiais.html">Materiais &amp; E-book</a></li>
-        <li><a href="sobre.html">Sobre o Projeto</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+  </header>
+
   <main>
     <section class="cabecalho-pagina">
       <div class="container">
@@ -33,34 +34,33 @@
         <p>Documentação das escolhas do grupo para a apresentação final (Aulas 7, 10 e 11).</p>
       </div>
     </section>
+
     <section class="secao">
       <div class="container">
         <div class="grid-duas-colunas">
+
           <div class="card">
-            <h2>Estrutura de Navegação (Mapa do Site)</h2>
-            <p>Organização das páginas HTML do portal:</p>
+            <h3>🗺️ Mapa do site</h3>
             <ul class="lista-simples">
-              <li><code>index.html</code> — Visão geral da profissão e chamada principal</li>
-              <li><code>pages/habilidades.html</code> — Competências, trilha e mercado</li>
-              <li><code>pages/materiais.html</code> — Banner, esboço de landing page e e-book</li>
-              <li><code>pages/sobre.html</code> — Arquitetura, hospedagem e créditos</li>
+              <li><strong>Início</strong> <code>index.html</code> — visão geral da profissão e chamada principal</li>
+              <li><strong>Habilidades</strong> <code>pages/habilidades.html</code> — competências, trilha e mercado</li>
+              <li><strong>Materiais</strong> <code>pages/materiais.html</code> — banner, landing page e e-book</li>
+              <li><strong>Sobre</strong> <code>pages/sobre.html</code> — arquitetura, hospedagem e créditos</li>
             </ul>
           </div>
+
           <div class="card">
-            <h2>Por que GitHub Pages? (Site Estático)</h2>
-            <p>
-              Este portal foi desenvolvido com <strong>HTML5 e CSS3</strong> como um <strong>site estático</strong>,
-              hospedado gratuitamente via <strong>GitHub Pages</strong>.
-            </p>
-            <p>
-              Diferente de sistemas em <strong>PHP ou WordPress</strong>, ele não exige processamento no servidor nem banco de dados
-              para exibir páginas informativas, garantindo carregamento rápido e versionamento via Git/GitHub.
-            </p>
+            <h3>🚀 Por que GitHub Pages?</h3>
+            <p><strong>Tecnologia</strong> Site estático em HTML5 e CSS3, hospedado gratuitamente no GitHub Pages.</p>
+            <p><strong>Por que estático</strong> Diferente de PHP ou WordPress, não precisa de processamento no servidor nem de banco de dados para exibir as páginas.</p>
+            <p><strong>Vantagens</strong> Carregamento rápido e versionamento do código com Git e GitHub.</p>
           </div>
+
         </div>
       </div>
     </section>
   </main>
+
   <footer class="rodape">
     <div class="container">
       <p>Projeto <strong>Viva Sua Profissão</strong> — Curso Técnico em Desenvolvimento de Sistemas (Proz Educação)</p>
