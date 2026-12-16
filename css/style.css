@@ -636,7 +636,6 @@ video {
   .hero p {
     text-align: left;
   }
-}
 
 @media (max-width: 480px) {
   .hero {
@@ -699,7 +698,6 @@ video {
   white-space: nowrap;
 }
 
-/* Telas pequenas: empilha e centraliza */
 @media (max-width: 900px) {
   .topo .container {
     flex-direction: column;
