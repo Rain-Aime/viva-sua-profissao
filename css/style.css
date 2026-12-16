@@ -284,6 +284,8 @@ body {
   color: #e2e8f0;
 }
 .botoes-hero {
+  display: flex;
+  flex-wrap: wrap;
   gap: 14px;
   margin-top: 8px;
   justify-content: center;
@@ -323,7 +325,16 @@ body {
   transform: translateY(-2px);
   box-shadow: none;
 }
-
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+} 
 .btn:hover,
 .btn:focus,
 .btn:active {
@@ -485,11 +496,10 @@ video {
   white-space: nowrap;
 }
 
-@media (max-width: 600px) {
-  .hero h1 {
-    white-space: normal;
+@media (max-width: 1100px) {
+  .topo .container {
+    padding: 10px 40px;
   }
-} 
 
   .container-cards {
     padding: 10px 40px;
@@ -540,6 +550,18 @@ video {
   .img-perguntas img {
     width: 100%;
     height: auto;
+  }
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .hero h1::before {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero p {
+    text-align: left;
   }
 }
 
