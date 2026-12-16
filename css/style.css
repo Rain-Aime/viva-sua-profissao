@@ -14,7 +14,7 @@
   box-sizing: border-box;
 }
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
   color: var(--cor-texto);
   background-color: var(--cor-fundo);
   line-height: 1.6;
@@ -254,7 +254,6 @@ body {
   }
 }
 .hero h1 {
-  font-family: 'Inter', Arial, sans-serif;
   font-weight: 800;
   color: #ffffff;
   letter-spacing: -0.5px;
@@ -285,22 +284,44 @@ body {
   color: #e2e8f0;
 }
 .botoes-hero {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+  justify-content: center;
 }
-.btn {
-  display: inline-block;
-  color: #e2e8f0;
+
+.botoes-hero .btn {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 12px 24px;
+  border-radius: 8px;
   text-decoration: none;
-  font-size: 1rem;
-  padding: 8px 14px;
-  border-radius: 6px;
-  border: none;
-  cursor: pointer;
-  background-color: rgba(5, 35, 65, 0.25);
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
-  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.botoes-hero .btn-primario {
+  background: linear-gradient(90deg, #008CFF, #33A9FF);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 140, 255, 0.35);
+}
+
+.botoes-hero .btn-primario:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 140, 255, 0.5);
+}
+
+.botoes-hero .btn-secundario {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  box-shadow: none;
+}
+
+.botoes-hero .btn-secundario:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: none;
 }
 
 .btn:hover,
@@ -317,20 +338,6 @@ body {
   background-color: rgba(5, 35, 65, 0.25);
   color: #e2e8f0;
   border: none;
-}
-
-.botoes-hero .btn {
-  background-color: #ffffff;
-  color: #052341;
-  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.35);
-}
-
-.botoes-hero .btn:hover,
-.botoes-hero .btn:focus,
-.botoes-hero .btn:active {
-  background-color: var(--cor-primaria);
-  color: #ffffff;
-  box-shadow: 0 4px 10px rgba(0, 140, 255, 0.5);
 }
 
 .cabecalho-pagina {
